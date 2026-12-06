@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Docking Easy is an interdisciplinary desktop workbench for kinase analysis, molecular docking, QM/MM and molecular dynamics.">
+  <meta name="theme-color" content="#070d18">
+  <title>Docking Easy | Protein–molecule interaction analysis</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <nav class="wrap navigation" aria-label="Main navigation">
+    <a class="brand" href="#start"><span class="mark" aria-hidden="true">DE</span><span>Docking Easy</span></a>
+    <div><a href="#workflow">Workflow</a><a href="#kinase">Modules</a><a href="#download" class="nav-download">Download</a></div>
+  </nav>
+  <div class="read-progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+  <section class="hero chapter" id="start" aria-labelledby="title">
+    <div class="wrap hero-copy">
+      <div class="hero-mark mark" aria-hidden="true">DE</div>
+      <h1 id="title">Docking Easy</h1>
+      <p class="positioning">Protein–molecule interaction analysis<br class="desktop"> across disciplines.</p>
+      <div class="hero-facts"><span>Evidence-linked target selection</span><span>Interactive molecular views</span><span>Local Windows workbench</span></div>
+    </div>
+    <figure class="wrap workflow" id="workflow">
+      <div class="panorama">
+        <img src="workflow.png" width="2172" height="724" alt="Five connected illustrations show intersecting gene networks, a kinase, a docked ligand, electron-density surfaces and a protein-motion ensemble.">
+      </div>
+      <ol class="workflow-stages" aria-label="Workflow stages">
+        <li><a href="#features"><span class="mobile-art art-network"></span>Network pharmacology</a></li>
+        <li><a href="#kinase"><span class="mobile-art art-kinase"></span>Kinase analysis</a></li>
+        <li><a href="#docking"><span class="mobile-art art-docking"></span>Molecular docking</a></li>
+        <li><a href="#qmmm"><span class="mobile-art art-qmmm"></span>QM/MM analysis</a></li>
+        <li><a href="#md"><span class="mobile-art art-md"></span>Molecular dynamics</a></li>
+      </ol>
+      <figcaption>Workflow illustration</figcaption>
+    </figure>
+  </section>
+
+  <section class="chapter feature-section" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <p class="eyebrow">Software features</p>
+      <h2 id="features-title">From a gene list<br>to a structural hypothesis.</h2>
+      <div class="feature-grid">
+        <article class="feature feature-main"><div class="feature-art art-network" aria-hidden="true"></div>
+          <div><h3>Bring your network analysis</h3><p>Start with the intersection of compound-associated and disease-associated human genes. Follow kinase–substrate evidence to nominate a protein for structural follow-up.</p></div>
+        </article>
+        <article class="feature"><div class="feature-art art-docking" aria-hidden="true"></div>
+          <div><h3>Inspect each pose</h3><p>Rotate the complex, compare a reference ligand, and export a ranked workbook and selected structures.</p></div>
+        </article>
+        <article class="feature"><div class="feature-art art-md" aria-hidden="true"></div>
+          <div><h3>Run on your workstation</h3><p>Launch from Windows and use the browser interface to manage local calculations and review outputs.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="module chapter" id="kinase" aria-labelledby="kinase-title">
+    <div class="wrap module-grid">
+      <div class="module-copy"><p class="eyebrow">Kinase analysis</p><h2 id="kinase-title">Find a target<br>worth testing.</h2>
+        <p>Paste human gene symbols from a Venn intersection. Inspect up to ten kinase candidates, their matched substrates and the supporting papers.</p>
+        <div class="module-art art-kinase" aria-hidden="true"></div>
+        <details><summary>Ranking method</summary><p>Direct kinase matches receive priority. Upstream candidates require at least two curated substrate matches. Enrichment uses a one-sided hypergeometric test with Benjamini–Hochberg correction. Candidate targets are hypotheses for follow-up.</p></details>
+      </div>
+      <figure class="evidence"><button class="zoom" type="button" aria-label="Enlarge the real kinase analysis result"><img loading="lazy" src="kinase-result.png" alt="Docking Easy kinase analysis with human gene symbols, ten ranked candidates and matched substrate counts."></button><figcaption><strong>Example output</strong> Human gene input with a ranked kinase table.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="module chapter alternate" id="docking" aria-labelledby="docking-title">
+    <div class="wrap module-grid">
+      <div class="module-copy"><p class="eyebrow">Molecular docking</p><h2 id="docking-title">See the ligand<br>in its pocket.</h2>
+        <p>Choose a reference site or a geometry-based pocket. Dock one ligand or screen a list with AutoDock Vina, then inspect the retained poses and their contacts.</p>
+        <div class="module-art art-docking" aria-hidden="true"></div>
+        <details><summary>Inputs and outputs</summary><p>Import a PDB or mmCIF receptor and SDF, MOL or MOL2 ligands. Batch mode supports Excel with Compound and SMILES columns. Export a ranked workbook, pose SDF, clean complex PDB or a PNG view.</p></details>
+      </div>
+      <figure class="evidence"><button class="zoom" type="button" aria-label="Enlarge the real molecular docking result"><img loading="lazy" src="docking-result.png" alt="Docking Easy docking interface showing the tadalafil pose and ranked interaction results for the PDE5A example."></button><figcaption><strong>Example output</strong> PDE5A–tadalafil docking with an inspectable pose and contact table.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="module chapter" id="qmmm" aria-labelledby="qmmm-title">
+    <div class="wrap module-grid">
+      <div class="module-copy"><p class="eyebrow">QM/MM analysis</p><h2 id="qmmm-title">Map the electronic<br>response.</h2>
+        <p>Carry a docked geometry forward to Psi4. Compare the ligand density in vacuum and in a receptor point-charge field, then inspect the difference as a 3D surface and a 2D projection.</p>
+        <div class="module-art art-qmmm" aria-hidden="true"></div>
+        <details><summary>Calculation settings</summary><p>The workflow uses fixed-geometry single-point calculations at RHF/STO-3G and charges within 12 Å. Set a Psi4 Python executable in Configure analysis tools.</p></details>
+      </div>
+      <figure class="evidence"><button class="zoom" type="button" aria-label="Enlarge the real QM/MM density result"><img loading="lazy" src="qmmm-result.png" alt="Calculated electron density difference for a docked tadalafil pose with red and blue 3D isosurfaces and a 2D density projection."></button><figcaption><strong>Example output</strong> Embedded-minus-vacuum electron density for the selected tadalafil pose.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="module chapter alternate" id="md" aria-labelledby="md-title">
+    <div class="wrap module-grid">
+      <div class="module-copy"><p class="eyebrow">Molecular dynamics</p><h2 id="md-title">Follow the protein<br>in motion.</h2>
+        <p>Prepare matched ligand-bound and protein-only systems. Check your hardware, repair the structure, and run a GROMACS benchmark before starting production MD.</p>
+        <div class="module-art art-md" aria-hidden="true"></div>
+        <details><summary>Simulation outputs</summary><p>Review Cα RMSD against each system’s equilibrated reference. Export trajectories, final frames, run inputs, checkpoints and logs. The displayed short run demonstrates the software workflow.</p></details>
+      </div>
+      <figure class="evidence"><button class="zoom" type="button" aria-label="Enlarge the real molecular dynamics result"><img loading="lazy" src="md-result.png" alt="GROMACS results in Docking Easy, with completed matched simulations and a two-curve C-alpha RMSD comparison."></button><figcaption><strong>Example output</strong> Cα RMSD comparison from a short matched simulation.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="chapter download-section" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <p class="eyebrow">Download and installation</p><h2 id="download-title">Get Docking Easy.</h2>
+      <div class="download-grid">
+        <article class="download-card"><h3>Docking Easy 1.1</h3><p>Windows x64 · Approximately 120 MB</p>
+          <a class="button" id="installer" href="https://github.com/GleasonCN/docking-easy/releases/download/v1.1.0/Docking-Easy-1.1-Windows-x64.exe">Download for Windows</a>
+          <p id="release-note">Configure GROMACS and Sobtop for MD and Psi4 for QM/MM in Configure analysis tools.</p>
+          <details id="installation" open><summary>Quick start</summary><ol><li>Open the setup program and choose <strong>Install</strong>, then <strong>Launch</strong>.</li><li>In Docking, select <strong>Load PDE5A example</strong>.</li><li>Run docking and inspect a pose or export the result workbook.</li></ol></details>
+        </article>
+        <article class="download-card"><h3>Copyright &amp; citation</h3><p>© 2026 Docking Easy authors. All rights reserved.</p><p>If you use Docking Easy for non-commercial academic research, cite the Docking Easy paper in publications and other research outputs.</p><p><strong>Paper DOI</strong> · Pending</p><p>Record the software version used in your Methods.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer">
+  <a class="brand" href="#start"><span class="mark" aria-hidden="true">DE</span><span>Docking Easy</span></a>
+  <div class="affiliations" aria-label="Affiliations">
+    <img src="affiliation-seals.png" alt="Fuzhou University seal">
+    <img src="affiliation-wordmark.png" alt="Fuzhou University Affiliated Provincial Hospital seal and wordmark">
+  </div>
+</footer>
+<dialog id="result-viewer" aria-label="Enlarged result"><button class="close" type="button" aria-label="Close enlarged result">Close</button><img alt=""><p></p></dialog>
+</body>
+</html>
